@@ -68,8 +68,8 @@ const caricaDati = async () => {
         if (temp === null || temp === undefined || !isFinite(Number(temp))) return '#95a5a6';
         const t = Number(temp);
         if (t <= 0) return '#0077ff';
-        if (t > 0 && t <= 10) return '#2ecc71';
-        if (t > 10 && t <= 20) return '#f1c40f';
+        if (t <= 10) return '#2ecc71';
+        if (t <= 20) return '#f1c40f';
         if (t > 20) return '#e74c3c';
         return '#95a5a6';
       };
